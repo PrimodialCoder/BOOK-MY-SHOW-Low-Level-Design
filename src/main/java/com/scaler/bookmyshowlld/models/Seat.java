@@ -22,4 +22,7 @@ public class Seat extends BaseModel{
 //    Seat : SeatType(M : 1)(One seat type can have multiple seats but one seat is of only one seat type)
     @ManyToOne
     private SeatType seatType;
+//    Seat : Screen(M : 1)(One screen can have multiple seats but one seat belongs to only one screen)
+    @ManyToOne
+    private Screen screen;
 }

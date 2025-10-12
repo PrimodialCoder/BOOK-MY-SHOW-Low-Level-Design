@@ -23,8 +23,7 @@ thats why may be all seats are stored in database but for a particular screen we
 public class Screen extends BaseModel{
     private String name;
 //    Screen : Seat(1:M)(One screen can have multiple seats but one seat is in only one screen)
-    @OneToMany
-    @JoinColumn(name = "screen_id")
+    @OneToMany(mappedBy = "screen")
     private List<Seat> seats;
 //    Screen : Theater(M : 1)(One theater can have multiple screens but one screen is in only one theater)
     @ManyToOne
